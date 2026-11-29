@@ -10,8 +10,6 @@ body {
     background: #ffffff;
 }
 
-
-
 .hero-image {
     background-image: url("imgs/atrio uni conservatorio.jpg");
     background-size: cover;
@@ -28,15 +26,11 @@ body {
     color: white;
 }
 
-
-
 .logo {
     width: 110px;
     height: auto;
     flex-shrink: 0;
 }
-
-
 
 .titoli {
     text-align: left;
@@ -67,8 +61,6 @@ body {
     text-decoration: underline;
 }
 
-
-
 .menu {
     background-color: #0e223d;
     position: sticky;
@@ -97,9 +89,6 @@ body {
     color: #d8b56d;
 }
 
-
-
-
 main {
     max-width: 1050px;
     margin: 0 auto;
@@ -115,13 +104,25 @@ main {
 }
 
 .intro h2 {
-    font-size: 36px;
+    font-size: 60px;
     font-weight: bold;
     font-style: italic;
+    text-align: center;
 }
 
 .intro-copy p {
     font-size: 22px;
+    padding-top: 0;
+    margin-top: 8;
+}
+
+.intro-copy h2 {
+    margin-bottom: 4px;
+}
+
+.intro-copy h2,
+.com-info h3 {
+    margin-top: 0
 }
 
 .com-info {
@@ -136,7 +137,6 @@ main {
 .media-placeholder {
     padding: 22px 0;
 }
-
 
 @media (max-width: 650px) {
     .intro {
@@ -191,8 +191,12 @@ main {
 
 .student-video h2 {
     color: #0e223d;
-    font-size: 30px;
+    font-size: 40px;
     margin-bottom: 15px;
+}
+
+.student-video h3 {
+    font-size: 40px;
 }
 
 .student-video p {
@@ -228,6 +232,11 @@ main {
     max-width: 100%;
     height: 450px;
     aspect-ratio: auto;
+}
+
+.location h2 {
+    font-size: 40px;
+    text-align: center;
 }
 
 /* ADMISSIONS */
