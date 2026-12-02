@@ -83,6 +83,42 @@ img {
 .links a:hover {
     color: rgb(95, 0, 0);
 }
+.dropdown {
+    display: inline-block;
+    position: relative;
+    margin-left: 15px;
+}
+.menu-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: var(--principal-color);
+    min-width: 130px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    z-index: 10;
+}
+.dropdown-content a {
+    display: block;
+    color: white;
+    padding: 10px;
+    margin: 0;
+}
+.dropdown-content a:hover {
+    background-color: var(--accent-color);
+    color: var(--principal-color);
+}
+.dropdown-content.show {
+    display: block;
+}
 .course-bar {
     width: 100%;
     background-color: var(--principal-color);
@@ -103,7 +139,8 @@ img {
     z-index: 2;
 }
 .announcements,
-.photo {
+.photo,
+.video {
     width: 220px;
     height: 150px;
     flex-shrink: 0;
@@ -127,12 +164,46 @@ img {
     color:white;
 }
 .photo img,
-.map iframe {
+.map iframe,
+.video iframe {
     width: 100%;
     height: 100%;
     display: block;
     border: 0;
     object-fit: cover;
+}
+.departments {
+    margin: 30px 20px 20px;
+}
+.departments h2 {
+    font-size: 30px;
+    color: var(--principal-color);
+    margin-bottom: 20px;
+}
+.department-card {
+    background-color:var(--accent-color);
+    padding: 25px 35px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.department-card h3 {
+    color: var(--principal-color);
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.department-card p {
+    color: var(--principal-color);
+    font-size: 16px;
+    line-height: 1.5;
+}
+.department-card a {
+    color: var(--principal-color);
+    text-decoration: none;
+}
+.department-card a:hover {
+    color: white;
+    text-decoration: underline;
 }
 footer {
     width: 100%;

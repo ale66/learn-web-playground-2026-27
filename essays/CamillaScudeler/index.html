@@ -23,7 +23,19 @@
       <a href="https://www.unimi.it/it">UNIMI</a>
       <a href="https://www.unimi.it/it/corsi/facolta-e-scuole/scienze-politiche-economiche-e-sociali">SPES</a>
       <a href="https://www.comune.milano.it/en/home/-/asset_publisher/ePzf0B9j3CKD/content/74322166">City of Milan</a>
-      <a href="https://www.youtube.com/watch?v=8FEvW_pcnjU">Welcome International Students</a>
+      <a href="https://www.youtube.com/watch?v=8FEvW_pcnjU">Welcome video</a>
+
+      <div class="dropdown">
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+        <div class="dropdown-content" id="myDropdown">
+            <a href="https://unimia.unimi.it/">Unimia</a>
+            <a href="https://myariel.unimi.it/">MyAriel</a>
+            <a href="https://sba.unimi.it/">Library Service</a>
+            <a href="https://www.unimi.it/en/study/student-services/welcome-desk-informastudenti">InformaStudenti</a>
+            <a href="https://www.unimi.it/en/search/who-and-where">Who and Where</a>
+        </div>
+      </div>
     </div>
 
     <div class="course-bar">
@@ -39,7 +51,55 @@
       <div class="photo">
         <img src="./imgs/aula informatica.jpg" alt="University of Milan">
       </div>
+
+      <div class="video">
+      <iframe
+        src="https://www.youtube.com/embed/RghVEp8_rPg"
+        title="Students and Quality Assurance"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+      </iframe>
     </div>
+  </div>
+
+    <section class="departments">
+
+    <h2>Departments</h2>
+
+    <div class="department-card">
+        <h3>Main Department</h3>
+        <p>
+            <a href="https://www.unimi.it/en/ugov/ou-structure/department-social-and-political-sciences">Department of Social and Political Sciences</a>
+            <br>
+            Via Conservatorio 7 - 20122 Milano (MI)
+            <br>
+            <a href="https://sps.unimi.it/">Web site</a>
+        </p>
+    </div>
+
+    <div class="department-card">
+        <h3>Associated Department</h3>
+        <p>
+            <a href="https://www.unimi.it/en/ugov/ou-structure/department-economics-management-and-quantitative-methods">Department of Economics, Management and Quantitative Methods</a>
+            <br>
+            Via Conservatorio 7 - 20122 Milano (MI)
+            <br>
+            <a href="https://demm.unimi.it/en">Web site</a>
+        </p>
+    </div>
+
+    <div class="department-card">
+        <h3>Associated department</h3>
+        <p>
+          <a href="https://www.unimi.it/en/ugov/ou-structure/department-international-legal-historical-and-political-studies">Department of international, legal, historical and political studies</a>
+          <br>
+          Via Conservatorio 7 - 20122 Milano (MI)
+          <br>
+          <a href="https://intgiurpol.unimi.it/">Web Site</a>
+        </p>
+    </div>
+  </div>
 
  <footer>
    <div class="map">
@@ -62,5 +122,10 @@
     <a href="https://www.unimi.it/it/note-legali">Legal Notes</a>
   </div>
  </footer>
+ <script>
+  function toggleMenu() {
+    document.getElementById("myDropdown").classList.toggle("show");
+   }
+ </script>
 </body>
 </html>
