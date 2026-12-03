@@ -504,6 +504,16 @@ body {
     filter: brightness(0) invert(1);
 }
 
+.salutation {
+    background-color: var(--secondary);
+    color: var(--primary);
+    text-align: center;
+    padding: 0.5rem;
+}
+.salutation:empty {
+    display: none;
+}
+
 /* ===== TELEFONO ===== */
 @media (max-width: 800px) {
 
