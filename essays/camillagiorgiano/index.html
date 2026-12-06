@@ -14,7 +14,16 @@
 
     <body onload="checkCookie()">
 
+    <!-- MENU DI NAVIGAZIONE -->
+    <nav class="navbar">
+        <a href="#video">Video</a>
+        <a href="#articles">Articles</a>
+        <a href="#where">Where</a>
+        <a href="#contacts">Contacts</a>
+    </nav>
+
     <!-- HERO -->
+    <header>
     <div class="hero-image">
         <a href="https://www.unimi.it/en" target="_blank">
             <img src="./imgs/14-unimi-original.png" alt="Unimi Logo" class="logo">
@@ -36,19 +45,23 @@
             Enter MA COM
         </a>
     </div>
+    </header>
 
+    <!-- SALUTO (cookie) -->
     <div id="salutation" class="salutation"></div>
 
+    <main>
+
     <!-- SEZIONE VIDEO -->
-    <section class="video-section">
+    <section class="video-section" id="video">
         <h3>Find out more</h3>
-        <a href="https://www.youtube.com/watch?v=U05p8FzkdyU" target="_blank" class="video">
-            <img src="https://img.youtube.com/vi/U05p8FzkdyU/maxresdefault.jpg" alt="Guarda il video su YouTube">
-        </a>
+        <div class="video">
+            <iframe src="https://www.youtube.com/embed/U05p8FzkdyU" title="MA COM video" allowfullscreen loading="lazy"></iframe>
+        </div>
     </section>
 
     <!-- SEZIONE ARTICOLI -->
-<section class="articles">
+<section class="articles" id="articles">
     <h3>Articles from COM</h3>
 
     <div class="articles-grid">
@@ -81,7 +94,7 @@
 </section>
 
 <!-- SEZIONE MAPPA -->
-<section class="map-section">
+<section class="map-section" id="where">
     <h3>Where we are</h3>
 
     <div class="map-layout">
@@ -124,7 +137,7 @@
 </section>
 
 <!-- SEZIONE TESTIMONIAL -->
-<section class="testimonials">
+<section class="testimonials" id="testimonials">
     <h3> What students say about us</h3>
 
     <div class="testimonials-grid">
@@ -142,8 +155,10 @@
     </div>
 </section>
 
+    </main>
+
 <!-- FOOTER -->
-<footer class="footer">
+<footer class="footer" id="contacts">
 
     <!-- Link in alto -->
     <nav class="footer-links">

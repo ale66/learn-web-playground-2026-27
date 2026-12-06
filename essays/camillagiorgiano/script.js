@@ -52,45 +52,12 @@ function getCookie(cname) {
   
 
 function checkCookie() {
-  /* if the username exists already inside the cookie 
-      then salute the returning user
+  /* se il cookie 'username' esiste gia', salutiamo chi torna
+     e lo invitiamo a iscriversi; altrimenti chiediamo nome e interesse
   */
 
   console.log("Now, the available cookies are:", document.cookie);
 
-  // is there a username cookie already?
-  let user = getCookie("username");
-
-  if (user != "") {
-    // returning user: salute them
-    document.getElementById('salutation').innerText = 'Hello ' + user + ', good to see you again!'
-
-    document.getElementById('salutation').style.backgroundColor = "antiquewhite";
-
-  } else {
-
-    user = prompt("Thanks for visiting! Please enter your name:", "");
-
-    if (user != "" && user != null) {
-
-      // this will be kept for 1 day
-      setCookie("username", user, 1);
-
-      // experiment with cookies!
-      let their_location = prompt("Great, and where are you today?", "In the lab");
-      setCookie("self_localisation", their_location, 0.5);
-
-
-      // returning user: salute them
-      document.getElementById('salutation').innerText = 'Hello ' + user + ', welcome to Webcomm!'
-
-      document.getElementById('salutation').style.backgroundColor = "antiquewhite";
-    }
-  }
-} 
-
-function checkCookie() {
-  console.log("Now, the available cookies are:", document.cookie);
   let user = getCookie("username");
 
   if (user != "") {
@@ -99,11 +66,16 @@ function checkCookie() {
       'Welcome back ' + user + '! Ready to enrol in MA COM?';
   } else {
     user = prompt("Thanks for visiting! Please enter your name:", "");
+
     if (user != "" && user != null) {
+      // il cookie dura 30 giorni
       setCookie("username", user, 30);
+
       let interest = prompt("What interests you most? (internship / courses / campus)", "courses");
       setCookie("interest", interest, 30);
-      document.getElementById('salutation').innerText = 'Hello ' + user + ', welcome to MA COM!';
+
+      document.getElementById('salutation').innerText =
+        'Hello ' + user + ', welcome to MA COM!';
     }
   }
 }

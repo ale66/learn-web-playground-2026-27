@@ -2,6 +2,11 @@
     box-sizing: border-box;
 }
 
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+
 img {
     max-width: 100%;
     height: auto;
@@ -76,7 +81,7 @@ body {
     width: 40%;
     margin: 0;
     color: var(--primary);
-    font-size: 64px;
+    font-size: 4rem;
     text-align: left;
     text-shadow: 0 2px 12px rgba(59, 42, 36, 0.7);
 }
@@ -90,7 +95,7 @@ body {
     width: 40%;
     margin: 0;
     color: var(--primary);
-    font-size: 30px;
+    font-size: 1.875rem;
     text-align: left;
     text-shadow: 0 2px 10px rgba(59, 42, 36, 0.7);
 }
@@ -104,7 +109,7 @@ body {
     padding: 18px 48px;
     background-color: var(--secondary);
     color: var(--primary);
-    font-size: 22px;
+    font-size: 1.375rem;
     font-weight: bold;
     text-decoration: none;
     border: 2px solid var(--secondary);
@@ -123,7 +128,7 @@ body {
 }
 
 .video-section h3 {
-    font-size: 32px;
+    font-size: 2rem;
     color: var(--secondary);
     margin: 0 auto 24px;
     padding-bottom: 12px;
@@ -145,41 +150,11 @@ body {
     box-shadow: 0 8px 24px rgba(59, 42, 36, 0.25);
 }
 
-.video img {
+.video iframe {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    border: 0;
     display: block;
-}
-
-/* Cerchio del pulsante play */
-.video::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 64px;
-    height: 64px;
-    transform: translate(-50%, -50%);
-    background-color: rgba(59, 42, 36, 0.75);
-    border-radius: 50%;
-    transition: background-color 0.2s;
-}
-
-/* Triangolo del play */
-.video::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-30%, -50%);
-    border-style: solid;
-    border-width: 13px 0 13px 22px;
-    border-color: transparent transparent transparent var(--primary);
-}
-
-.video:hover::before {
-    background-color: var(--tertiary);
 }
 
 /* ===== ARTICOLI ===== */
@@ -190,7 +165,7 @@ body {
 }
 
 .articles h3 {
-    font-size: 32px;
+    font-size: 2rem;
     color: var(--primary);
     margin: 0 auto 40px;
     padding-bottom: 12px;
@@ -209,21 +184,8 @@ body {
 
 /* Ogni riquadro */
 .card {
-    background-color: var(--primary);
-    text-align: left;
-    overflow: hidden;
-    border-top: 6px solid var(--tertiary);      /* bordo superiore terracotta */
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    transition: transform 0.2s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-}
-
-/* Ogni riquadro */
-.card {
     display: flex;                              /* permette di tenere il pulsante in basso */
+    overflow: hidden;
     background-color: var(--primary);
     text-align: left;
     border-top: 6px solid var(--tertiary);      /* bordo superiore terracotta */
@@ -244,7 +206,7 @@ body {
 
 .card-body h4 {
     margin: 0 0 15px;
-    font-size: 24px;
+    font-size: 1.5rem;
     line-height: 1.25;
     color: var(--secondary);
 }
@@ -278,7 +240,7 @@ body {
 }
 
 .map-section h3 {
-    font-size: 32px;
+    font-size: 2rem;
     color: var(--secondary);
     margin: 0 auto 30px;
     padding-bottom: 12px;
@@ -307,7 +269,7 @@ body {
 
 .map-info h4 {
     margin: 0 0 6px;
-    font-size: 14px;
+    font-size: 0.875rem;
     letter-spacing: 1px;
     text-transform: uppercase;
     color: var(--secondary);
@@ -358,7 +320,7 @@ body {
 }
 
 .testimonials h3 {
-    font-size: 32px;
+    font-size: 2rem;
     color: var(--primary);
     margin: 0 auto 40px;
     padding-bottom: 12px;
@@ -388,7 +350,7 @@ body {
 /* Virgolettato grande in terracotta */
 .testimonial::before {
     content: "“";
-    font-size: 90px;
+    font-size: 5.625rem;
     line-height: 1;
     height: 50px;                       /* riduce lo spazio sotto le virgolette */
     color: var(--tertiary);
@@ -396,7 +358,7 @@ body {
 
 .testimonial-text {
     margin: 0 0 20px;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 1.6;
     font-style: italic;
     color: var(--secondary);
@@ -429,7 +391,7 @@ body {
 .footer-links a {
     color: var(--primary);
     text-decoration: none;
-    font-size: 18px;
+    font-size: 1.125rem;
 }
 
 .footer-links a:hover {
@@ -467,7 +429,7 @@ body {
 
 .footer-social p {
     margin: 0 0 15px;
-    font-size: 20px;
+    font-size: 1.25rem;
 }
 
 .social-icons {
@@ -504,12 +466,42 @@ body {
     filter: brightness(0) invert(1);
 }
 
+/* ===== MENU DI NAVIGAZIONE ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0.75rem;
+    background-color: rgba(59, 42, 36, 0.9);
+}
+
+.navbar a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: var(--tertiary);
+}
+
+section, footer {
+    scroll-margin-top: 3.5rem;
+}
+
+/* ===== SALUTO (cookie) ===== */
 .salutation {
     background-color: var(--secondary);
     color: var(--primary);
     text-align: center;
     padding: 0.5rem;
 }
+
 .salutation:empty {
     display: none;
 }
@@ -598,5 +590,17 @@ body {
     }
     .footer-logo {
         justify-content: center;
+    }
+
+    .video-section h3,
+    .articles h3,
+    .map-section h3,
+    .testimonials h3 {
+        font-size: 1.5rem;
+    }
+
+    .navbar {
+        gap: 1rem;
+        font-size: 0.875rem;
     }
 }
