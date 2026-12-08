@@ -1,5 +1,149 @@
-p {
-    text-align-last: left;
-    text-style: oblique;
+/* GENERAL SETTINGS */
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 100%;
 }
 
+
+/* BODY */
+
+body {
+    max-width: 70em;
+    margin: auto;
+    font-size: 1em;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #17324f;
+    color: white;
+    padding: 2em;
+}
+
+
+/* MAIN TITLE */
+
+h1 {
+    display: inline-block;
+    padding-left: .5em;
+    font-size: 2.5em;
+    color: white;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    padding: .8em;
+    text-transform: uppercase;
+    background-color: #dce5ef;
+}
+
+nav ul {
+    list-style-type: none;
+    padding-left: .5em;
+}
+
+nav li {
+    display: inline-block;
+    padding-right: 1.5em;
+}
+
+nav a {
+    color: #17324f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6685a3;
+    text-decoration: underline;
+}
+
+
+/* MAIN */
+
+main {
+    background-color: #f4f6f9;
+    padding: 1em;
+}
+
+
+/* ARTICLE */
+
+article {
+    display: inline-block;
+    vertical-align: top;
+    padding: 1.5em;
+    width: 74%;
+    background-color: white;
+}
+
+
+/* SECTION TITLES */
+
+h2 {
+    font-size: 2em;
+    color: #17324f;
+    margin-bottom: .5em;
+    margin-top: .5em;
+}
+
+
+/* PARAGRAPHS */
+
+article p {
+    margin-bottom: 1em;
+    font-style: normal;
+}
+
+
+/* PROFILE IMAGE */
+
+article img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+
+
+/* ASIDE */
+
+aside {
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    padding: 1em;
+    background-color: #e8edf3;
+}
+
+
+/* ASIDE TITLES */
+
+h3 {
+    font-size: 1.25em;
+    margin-bottom: .5em;
+    margin-top: .8em;
+    color: #476785;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 1em;
+    background-color: #17324f;
+    color: white;
+    text-align: center;
+}
