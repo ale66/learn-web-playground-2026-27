@@ -106,8 +106,8 @@ e. [discretionary: make the MA COM refactoring a stand-alone repo, e.g., `<your-
 | [https://ludovicapinto.github.io/](https://ludovicapinto.github.io/) | [https://manuelarosco.github.io/](https://manuelarosco.github.io/) |
 | [https://marta887.github.io/](https://marta887.github.io/) | [https://martinafaccio.github.io/](https://martinafaccio.github.io/) |
 | [https://matildepaolantonio.github.io/](https://matildepaolantonio.github.io/) | [https://mattiaspagnoloo.github.io/](https://mattiaspagnoloo.github.io/) |
-| [https://polinahetmane.github.io/](https://polinahetmane.github.io/) | [https://silviadivito111.github.io/](https://silviadivito111.github.io/) |
-| [https://sofiapresburgo.github.io/](https://sofiapresburgo.github.io/) |  |
+| [https://polinahetmane.github.io/](https://polinahetmane.github.io/) | [https://silviadivito111.github.io/](https://silviadivito111.github.io/) | 
+| [https://sofiapresburgo.github.io/](https://sofiapresburgo.github.io/) | [https://elenafattore.github.io/](https://elenafattore.github.io/) |
 
 
 ### Upcoming 
@@ -125,7 +125,7 @@ e. [discretionary: make the MA COM refactoring a stand-alone repo, e.g., `<your-
 | [https://VitaShmakova.github.io/](https://VitaShmakova.github.io/) | [https://Vlada24UNIMI.github.io/](https://Vlada24UNIMI.github.io/) |
 | [https://alessandramalvicini.github.io/](https://alessandramalvicini.github.io/) | [https://annachiaramarsilii.github.io/](https://annachiaramarsilii.github.io/) |
 | [https://bea-bianco.github.io/](https://bea-bianco.github.io/) | [https://clarissaungaro.github.io/](https://clarissaungaro.github.io/) |
-| [https://elenafattore.github.io/](https://elenafattore.github.io/) | [https://federicomatteo2002-a11y.github.io/](https://federicomatteo2002-a11y.github.io/) |
+| [https://federicomatteo2002-a11y.github.io/](https://federicomatteo2002-a11y.github.io/) | |  
 | [https://francescavitale.github.io/](https://francescavitale.github.io/) | [https://francescoportale.github.io/](https://francescoportale.github.io/) |
 | [https://guiaesposito05.github.io/](https://guiaesposito05.github.io/) | [https://igaluczak.github.io/](https://igaluczak.github.io/) |
 | [https://irene.zurlo.github.io/](https://irene.zurlo.github.io/) | [https://isaacampa00.github.io/](https://isaacampa00.github.io/) |
