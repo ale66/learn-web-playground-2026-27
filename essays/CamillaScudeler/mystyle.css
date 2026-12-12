@@ -17,6 +17,9 @@ img {
     max-width: 100%;
     height: auto;
 }
+.hero {
+    width: 100%;
+}
 .hero-image {
     width: 100vw;
     height: 70vh;
