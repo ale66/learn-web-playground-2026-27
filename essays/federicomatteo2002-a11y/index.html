@@ -24,6 +24,7 @@
         </div>
 
         <!-- Top black announcement bar -->
+        <!-- Moving announcement bar ticker created with Google Gemini -->
         <div class="announcement-bar" role="region" aria-label="Announcements">
             <div class="announcement-controls">
                 <span class="announcement-counter" id="announcementCounter">1 / 2</span>
@@ -31,9 +32,16 @@
                 <button type="button" class="announcement-arrow" id="nextAnnouncement" aria-label="Next announcement">&rsaquo;</button>
             </div>
 
-            <p class="announcement-text" id="announcementText">
-                Orders placed between 17/11/2026 and 23/12/2026 can be returned until 12/01/2027
-            </p>
+            <div class="announcement-viewport">
+                <div class="announcement-marquee">
+                    <p class="announcement-text" id="announcementText">
+                        Orders placed between 17/11/2026 and 23/12/2026 can be returned until 12/01/2027
+                    </p>
+                    <p class="announcement-text" aria-hidden="true">
+                        Orders placed between 17/11/2026 and 23/12/2026 can be returned until 12/01/2027
+                    </p>
+                </div>
+            </div>
         </div>
     </header>
     <!-- End of the site top -->
@@ -345,3 +353,4 @@
 </body>
 
 </html>
+
