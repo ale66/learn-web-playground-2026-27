@@ -1,5 +1,3 @@
-
-
 body { Color: white;
        Background-color: darkgrey;
        margin: 0; } 
@@ -127,17 +125,21 @@ body { Color: white;
   color: white;
 }
 
-/* Moving announcement bar ticker created with Google Gemini */
+/* Moving announcement bar ticker (reverse direction) created with Google Gemini */
 .announcement-viewport {
   flex: 1;
+  min-width: 0;
   overflow: hidden;
   padding: 0 110px;
+  box-sizing: border-box;
 }
 
 .announcement-marquee {
   display: flex;
+  align-items: center;
   width: max-content;
-  animation: announcement-scroll 18s linear infinite;
+  will-change: transform;
+  animation: announcement-scroll-reverse 18s linear infinite;
 }
 
 .announcement-bar:hover .announcement-marquee {
@@ -145,16 +147,18 @@ body { Color: white;
 }
 
 .announcement-marquee .announcement-text {
+  flex: 0 0 auto;
   padding: 0 48px 0 0;
+  margin: 0;
   white-space: nowrap;
 }
 
-@keyframes announcement-scroll {
+@keyframes announcement-scroll-reverse {
   0% {
-    transform: translateX(0);
+    transform: translateX(-50%);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translateX(0);
   }
 }
 
@@ -164,4 +168,3 @@ body { Color: white;
     padding: 0;
   }
 }
-
