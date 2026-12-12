@@ -1,137 +1,352 @@
 <!DOCTYPE html>
-
-<html lang="it">
+<html lang="en">
 
 <head>
-                <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title> Università degli Studi di Milano: Corso di comunicazione pubblica e d’impresa (COM) </title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="mystyle.css">
-        <link rel="stylesheet" href="Mystyle2.css">
-
-    <link rel="icon" type="image/x-icon" href="https://commons.wikimedia.org/wiki/Special:FilePath/Unimi-logo.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Giuseppe Rambaldi Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
 </head>
-        
-<i class="fa fa-instagram"></i>
-        
-<i class="fa fa-linkedin-square"></i>
 
-        <!-- Add icon library -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body id="top">
 
-<!-- Add font awesome icons -->
-<a href="#" class="fa fa-facebook"></a>
-<a href="#" class="fa fa-twitter"></a>
+    <!-- class site top created by Gemini -->
+    <header class="site-top">
+        <!-- Top light bar with brand name -->
+        <div class="brand-bar">
+            <a href="#top" class="brand-logo">GIUSEPPE RAMBALDI</a>
+            <div class="brand-utils">
+                <a href="#recommended-heading" aria-label="Stores">Stores</a>
+                <a href="#top" aria-label="Account">Account</a>
+            </div>
+        </div>
 
-<body>
+        <!-- Top black announcement bar -->
+        <div class="announcement-bar" role="region" aria-label="Announcements">
+            <div class="announcement-controls">
+                <span class="announcement-counter" id="announcementCounter">1 / 2</span>
+                <button type="button" class="announcement-arrow" id="prevAnnouncement" aria-label="Previous announcement">&lsaquo;</button>
+                <button type="button" class="announcement-arrow" id="nextAnnouncement" aria-label="Next announcement">&rsaquo;</button>
+            </div>
 
-<header class="site-header">
-  <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Unimi-logo.png"
-    alt="Minerva, Università degli Studi di Milano"
-  >
-</header>
+            <p class="announcement-text" id="announcementText">
+                Orders placed between 17/11/2026 and 23/12/2026 can be returned until 12/01/2027
+            </p>
+        </div>
+    </header>
+    <!-- End of the site top -->
 
- <nav class="navbar">
-  <a href="https://www.unimi.it/it">Home</a> |
-  <a href="https://www.unimi.it/it/corsi">Corsi</a> |
-  <a href="https://www.unimi.it/it/corsi/corsi-di-laurea-magistrale">Laurea Magistrale</a> |
-  <a href="#corso">Comunicazione pubblica e d’impresa (COM)</a>
-</nav>
+    <!-- The doctype tag, the head tag and the body tag come from W3C -->
+    <div class="div1">
+        <!-- HOMEWORK ABOUT MAIN PAGE -->
+        <!-- MAIN PAGE -->
 
+        <!-- The navigation bar originally came from W3C. I asked Google Gemini to add the links to the menu and search pages. It said how to create navigation class left and navigation class right in order to push each respective element towards the respective sides like in the original Armani site. -->
+        <nav class="navigationbar" aria-label="Main navigation">
+            <div class="navigation-left">
+                <span aria-hidden="true">☰</span>
+                <a href="#top">Menu</a>
 
-<div class="hero-image">
-  <div class="hero-text">
-    <h1>Università degli studi di Milano</h1>
-      <p> Laurea Magistrale - A. A. 2026/27 </p>
-        <a class="button" href="#corso"> Scopri il corso </a>
-  </div>
-</div>
+                <span aria-hidden="true">⌕</span>
+                <a href="#searchOverlay" id="openSearchLink">Search</a>
+            </div>
 
-<div class="main-text">
-
-<h1> Laurea magistrale </h1>
-<h1> LM-59 R - Scienze della comunicazione pubblica, d'impresa e pubblicità </h1>
-
-<div class="official-text">
-  
-<h2 id="corso"> Il corso </h2>
-<p> Il corso prepara gli studenti a lavorare nei settori comunicativi di aziende private o istituzioni pubbliche. </p>
-<p> È erogato sia in lingua italiana che in inglese. </p>
-
-</div>
-  <div style="clear: both;"></div>
-</div>  
-
-  <div class="media">
-  
-  <iframe 
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/ZP-8QcPAa58" title="University of Milan Presentation"
-    allowfullscreen></iframe>
-
-       <script> document.title = "Università degli Studi di Milano: Corso di comunicazione pubblica e d’impresa (COM)"; </script>
-    
-  <iframe
-  width="450"
-  height="250"
-  frameborder="0" style="border:0"
-  referrerpolicy="strict-origin-when-cross-origin"
-  loading="lazy"
-  src="https://maps.google.com/maps?q=Universit%C3%A0%20degli%20Studi%20di%20Milano&t=&z=15&ie=UTF8&iwloc=&output=embed"
-  allowfullscreen>
-</iframe>
+            <div class="navigation-right">
+                <a href="#top">Contacts</a>
+                <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </div>
+        </nav>
     </div>
 
-        let elements = document.getElementsByName("fname");
+    <!-- Code that originally was created by the user Chiller on stack overflow but that I asked Gemini to change. -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+        <div class="search-panel-inner">
+            <div class="search-top">
+                <h2>What are you looking for?</h2>
+                <button type="button" id="closeSearch">Close</button>
+            </div>
 
+            <form id="searchForm" onsubmit="return false;">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by product, size, or color"
+                />
+            </form>
 
-let num = document.getElementsByName("animal").length;
+            <div class="brand-tabs" id="brandTabs">
+                <button type="button" class="active" data-brand="ALL">ALL</button>
+                <button type="button" data-brand="GIUSEPPE RAMBALDI">GIUSEPPE RAMBALDI</button>
+                <button type="button" data-brand="ATELIER">ATELIER</button>
+                <button type="button" data-brand="STUDIO">STUDIO</button>
+            </div>
 
+            <div class="products-grid" id="productsGrid"></div>
 
-const collection = document.getElementsByClassName("example");
+            <!-- The gallery code comes from Stack Overflow (https://stackoverflow.com/questions/66759083/creating-a-product-gallery, answer https://stackoverflow.com/a/66759313 by user nad, CC BY-SA 4.0). -->
+            <div class="gallery">
+                @foreach ($image as $item)
+                <div class="gallery__item">
+                    <a class="image-zoom" href="{{ asset('uploads/property/large/'.$item->path) }}" rel="prettyPhoto[gallery]">
+                        <img src="{{ asset('uploads/property/small/'.$item->path) }}" class="img-responsive" alt="CEC Gallery">
+                    </a>
+                </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
+    <!-- End of the search bar overlay section -->
 
+    <!-- This carousel down here is for the bags and accessories. Originally it came from W3C. Afterwards I asked Gemini to include the links to the pictures. -->
+    <section class="carousel" aria-labelledby="accessories-carousel-heading">
+        <h2 id="accessories-carousel-heading" class="visuallyhidden">Giuseppe Rambaldi Accessories</h2>
+        <a href="#accessories-carousel-heading">Bags for her</a>
+        <a href="#accessories-carousel-heading">Bags for him</a>
 
-const collection = document.getElementsByClassName("example color");
+        <!-- START: Carousel navigation buttons added by Gemini -->
+        <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Previous slide">&lsaquo;</button>
+            <button type="button" class="carousel-btn" id="carouselNext" aria-label="Next slide">&rsaquo;</button>
+        </div>
+        <!-- END: Carousel navigation buttons added by Gemini -->
 
-        <article>
+        <ul class="carousel-track" id="carouselTrack">
+            <li class="slide">
+                <a href="#recommended-heading" class="slide-link">
+                    <div class="image-hover-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1711051513016-72baa1035293?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Shoes for women - front view" class="img-main" width="500" height="600">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80"
+                            alt="Shoes for women - detail view" class="img-hover" width="500" height="600" loading="lazy">
+                    </div>
+                    <span>Shoes for women</span>
+                </a>
+            </li>
+            <li class="slide">
+                <a href="#recommended-heading" class="slide-link">
+                    <div class="image-hover-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1670984281009-863453504c52?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Shoes for men - front view" class="img-main" width="500" height="600">
+                        <img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80"
+                            alt="Shoes for men - detail view" class="img-hover" width="500" height="600" loading="lazy">
+                    </div>
+                    <span>Shoes for men</span>
+                </a>
+            </li>
+            <li class="slide">
+                <a href="#recommended-heading" class="slide-link">
+                    <div class="image-hover-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1681498856888-2f3552c0b189?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Women's bags and leather goods" class="img-main" width="500" height="600">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+                            alt="Women's bags - alternate view" class="img-hover" width="500" height="600" loading="lazy">
+                    </div>
+                    <span>Women's bags and leather goods</span>
+                </a>
+            </li>
+            <li class="slide">
+                <a href="#recommended-heading" class="slide-link">
+                    <div class="image-hover-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1671028547411-12a7fb233ddd?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Men's bags and leather goods" class="img-main" width="500" height="600">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+                            alt="Men's bags - alternate view" class="img-hover" width="500" height="600" loading="lazy">
+                    </div>
+                    <span>Men's bags and leather goods</span>
+                </a>
+            </li>
+        </ul>
+    </section>
 
-<h2>Google Chrome</h2>
+    <!-- Promo pop up created by Gemini to imitate the one from the Armani website -->
+    <div class="promo-modal" id="promoModal" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+        <div class="promo-card">
+            <button type="button" class="promo-close" id="closePromoModal" aria-label="Close modal">&times;</button>
 
-<p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
+            <div class="promo-media">
+                <img
+                    src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=900&q=80"
+                    alt="Gift box with ribbon and details"
+                    loading="lazy"
+                >
+            </div>
 
-</article>
+            <div class="promo-content">
+                <h2 id="promoTitle" class="promo-title">ALL I WANT IS G|R</h2>
+                <p class="promo-text">
+                    Tailored silhouettes, refined textures, and timeless essentials.
+                    Explore the holiday gift selection designed for every style.
+                </p>
 
+                <div class="promo-actions">
+                    <a href="#recommended-heading" class="promo-btn">Men</a>
+                    <a href="#recommended-heading" class="promo-btn">Women</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
-<article>
+    <div class="hero-image">
+        <div class="hero-split">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Men tailored dark suit look" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1788800602386-c8b87d386c5d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Women evening runway look" loading="lazy">
+        </div>
+        <div class="hero-text">
+            <h1>Giuseppe Rambaldi</h1>
+            <p>Passion with style</p>
+            <a href="#accessories-carousel-heading" class="hero-cta">Discover</a>
+        </div>
+    </div>
 
-<h2>Mozilla Firefox</h2>
+    <!-- Clickable part with title and arrow -->
+    <details>
+        <summary>Explore the collection</summary>
+        <div class="dropdown-content">
+            <ul class="dropdown-list">
+                <li><a href="#top">Giuseppe Rambaldi</a></li>
+                <li><a href="#accessories-carousel-heading">Women Footwear</a></li>
+                <li><a href="#accessories-carousel-heading">Men Footwear</a></li>
+                <li><a href="#recommended-heading">Home &amp; Objects</a></li>
+                <li><a href="#top">Client Care</a></li>
+            </ul>
+        </div>
+    </details>
 
-<p>Mozilla Firefox is an open-source web browser developed by Mozilla. Firefox has been the second most popular web browser since January, 2018.</p>
+    <!-- The hero image tag and the img search tag originally came from W3C. I asked Google Gemini to find the links to the images and apply them. -->
+    <div class="hero-image">
+        <img src="https://images.vs-static.com/4Dmypj-_hspjjK_71Iiocl4gaHg=/536x0:1578x1563/1900x0/R222_TBA_Shot_02_0274_FNL_150dpi_705c07af3e/R222_TBA_Shot_02_0274_FNL_150dpi_705c07af3e.webp"
+            alt="The charm of the festive season women's evening collection" loading="lazy">
+        <div class="hero-text">
+            <h2>The charm of the festive season</h2>
+            <a href="#accessories-carousel-heading" class="hero-cta">Discover the women's collection</a>
+        </div>
+    </div>
 
-</article>
+    <div class="hero-image">
+        <img src="https://www.azafashions.com/blog/wp-content/uploads/2023/07/Horizontal-1.jpg"
+            alt="The dress code of the festive season men's evening suit" loading="lazy">
+        <div class="hero-text">
+            <h2>The dress code of the festive season</h2>
+            <a href="#accessories-carousel-heading" class="hero-cta">Discover the men's collection</a>
+        </div>
+    </div>
 
+    <div class="hero-image">
+        <img src="https://ilziyokwyxmiwigugrcl.supabase.co/storage/v1/object/public/admin-uploads/stories/1791446282079-71pqx1s.png"
+            alt="Our table selection festive dining table setting" loading="lazy">
+        <div class="hero-text">
+            <h2>Our table selection</h2>
+            <a href="#recommended-heading" class="hero-cta">Discover the collection</a>
+        </div>
+    </div>
 
-<article>
+    <!-- START: Recommended products section (Giuseppe Rambaldi Experience) -->
+    <section class="recommended-bar" aria-labelledby="recommended-heading">
+        <div class="recommended-header">
+            <h2 id="recommended-heading" class="recommended-title">Recommended for you</h2>
+            <a href="#searchOverlay" class="recommended-more">View all</a>
+        </div>
 
-<h2>Microsoft Edge</h2>
+        <div class="recommended-track">
+            <article class="recommended-card">
+                <a href="#accessories-carousel-heading" class="recommended-link">
+                    <div class="recommended-thumb">
+                        <img src="https://plus.unsplash.com/premium_photo-1670984281009-863453504c52?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Tailored leather loafers" width="400" height="480" loading="lazy">
+                    </div>
+                    <span class="recommended-label">Tailored Leather Loafers</span>
+                </a>
+            </article>
 
-<p>Microsoft Edge is a web browser developed by Microsoft, released in 2015. Microsoft Edge replaced Internet Explorer.</p>
+            <article class="recommended-card">
+                <a href="#accessories-carousel-heading" class="recommended-link">
+                    <div class="recommended-thumb">
+                        <img src="https://plus.unsplash.com/premium_photo-1681498856888-2f3552c0b189?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Minimalist structured handbag" width="400" height="480" loading="lazy">
+                    </div>
+                    <span class="recommended-label">Minimalist Structured Bag</span>
+                </a>
+            </article>
 
-</article>
+            <article class="recommended-card">
+                <a href="#accessories-carousel-heading" class="recommended-link">
+                    <div class="recommended-thumb">
+                        <img src="https://plus.unsplash.com/premium_photo-1671028547411-12a7fb233ddd?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Matte black leather tote" width="400" height="480" loading="lazy">
+                    </div>
+                    <span class="recommended-label">Matte Black Leather Tote</span>
+                </a>
+            </article>
 
+            <article class="recommended-card">
+                <a href="#accessories-carousel-heading" class="recommended-link">
+                    <div class="recommended-thumb">
+                        <img src="https://plus.unsplash.com/premium_photo-1711051513016-72baa1035293?fm=jpg&q=80&w=800&h=960&fit=crop"
+                            alt="Evening footwear edit" width="400" height="480" loading="lazy">
+                    </div>
+                    <span class="recommended-label">Evening Footwear Edit</span>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- END: Recommended products section -->
 
-<title>HTML Elements Reference</title><footer class="footer"> Università degli studi di Milano <br>
-Tel: +39 02 5032 5032 <br>
-InformaStudenti <br>
-Posta Elettronica Certificata <br>
-C.F. 80012650158 - P.I. 03064870151 <br>
-Codice LEI <br>
-©Copyright 2025 </footer>
+    <hr>
 
+    <section class="footer-columns" aria-label="Site sections">
+        <div class="footer-col">
+            <h2>Collections</h2>
+            <a href="#accessories-carousel-heading">Women</a>
+            <a href="#accessories-carousel-heading">Men</a>
+        </div>
+        <div class="footer-col">
+            <h2>Experience</h2>
+            <a href="#searchOverlay">Search</a>
+            <a href="#recommended-heading">Boutiques</a>
+        </div>
+        <div class="footer-col">
+            <h2>Client Care</h2>
+            <a href="#top">Contacts</a>
+            <a href="#top">Returns</a>
+        </div>
+        <div class="footer-col">
+            <h2>Giuseppe Rambaldi</h2>
+            <a href="#top">Presentation</a>
+            <a href="#top">Back to top</a>
+        </div>
+    </section>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <p>Follow us on:</p>
+            <i class="fa fa-facebook-f" aria-hidden="true"></i>
+            <i class="fa fa-instagram" aria-hidden="true"></i>
+            <i class="fa fa-youtube-play" aria-hidden="true"></i>
+        </div>
+
+        <!-- The original social media and payment icons come from W3C. They don't work since there are no real social media accounts since the subject of the site (Giuseppe Rambaldi) is not real. At first the icons didn't appear and so I asked Google Gemini to give me the link to Fontawesome to put in the link section. -->
+        <!-- The div element comes from W3C -->
+
+        <div class="payment-icons">
+            <i class="fa fa-cc-paypal" aria-hidden="true"></i>
+            <i class="fa fa-cc-mastercard" aria-hidden="true"></i>
+            <i class="fa fa-cc-visa" aria-hidden="true"></i>
+        </div>
+    </div>
+
+    <!-- The footer element originally came from W3C. Gemini told me how to implement the footer class in order to put a black background. It also told me how put the words on the left. -->
+    <footer class="footer">
+        Copyright &copy; 2026 Giuseppe Rambaldi - All rights reserved
+    </footer>
+    <!-- I chose a color scheme with light grey, dark grey and ... because it fitted the elegant atmosphere of an elegant website -->
+
+    <div class="return-banner">
+        <a href="#top">Get back to the top</a>
+    </div>
+
+    <script src="script.js" defer></script>
 </body>
-</html>
 
+</html>
