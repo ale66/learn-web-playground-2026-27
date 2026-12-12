@@ -127,3 +127,41 @@ body { Color: white;
   color: white;
 }
 
+/* Moving announcement bar ticker created with Google Gemini */
+.announcement-viewport {
+  flex: 1;
+  overflow: hidden;
+  padding: 0 110px;
+}
+
+.announcement-marquee {
+  display: flex;
+  width: max-content;
+  animation: announcement-scroll 18s linear infinite;
+}
+
+.announcement-bar:hover .announcement-marquee {
+  animation-play-state: paused;
+}
+
+.announcement-marquee .announcement-text {
+  padding: 0 48px 0 0;
+  white-space: nowrap;
+}
+
+@keyframes announcement-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .announcement-viewport {
+    width: 100%;
+    padding: 0;
+  }
+}
+
