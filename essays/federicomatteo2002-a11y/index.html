@@ -54,16 +54,16 @@
         <!-- The navigation bar originally came from W3C. I asked Google Gemini to add the links to the menu and search pages. It said how to create navigation class left and navigation class right in order to push each respective element towards the respective sides like in the original Armani site. -->
         <nav class="navigationbar" aria-label="Main navigation">
             <div class="navigation-left">
-                <span aria-hidden="true">☰</span>
-                <a href="#top">Menu</a>
+                <span aria-hidden="true">&#9776;</span>
+                <a href="#top" aria-label="Open menu">Menu</a>
 
-                <span aria-hidden="true">⌕</span>
-                <a href="#searchOverlay" id="openSearchLink">Search</a>
+                <span aria-hidden="true">&#8981;</span>
+                <a href="#searchOverlay" id="openSearchLink" aria-label="Open search">Search</a>
             </div>
 
             <div class="navigation-right">
-                <a href="#top">Contacts</a>
-                <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                <a href="#top" aria-label="Contacts">Contacts</a>
+                <i class="fa fa-shopping-bag" aria-label="Shopping bag" role="img"></i>
             </div>
         </nav>
     </div>
@@ -81,7 +81,7 @@
                     type="search"
                     id="searchInput"
                     placeholder="Search by product, size, or color"
-                />
+                >
             </form>
 
             <div class="brand-tabs" id="brandTabs">
@@ -93,15 +93,18 @@
 
             <div class="products-grid" id="productsGrid"></div>
 
-            <!-- The gallery code comes from Stack Overflow (https://stackoverflow.com/questions/66759083/creating-a-product-gallery, answer https://stackoverflow.com/a/66759313 by user nad, CC BY-SA 4.0). -->
+            <!-- Static gallery items replacing server-side template tags for GitHub Pages -->
             <div class="gallery">
-                @foreach ($image as $item)
                 <div class="gallery__item">
-                    <a class="image-zoom" href="{{ asset('uploads/property/large/'.$item->path) }}" rel="prettyPhoto[gallery]">
-                        <img src="{{ asset('uploads/property/small/'.$item->path) }}" class="img-responsive" alt="CEC Gallery">
+                    <a href="#accessories-carousel-heading">
+                        <img src="https://plus.unsplash.com/premium_photo-1711051513016-72baa1035293?fm=jpg&q=80&w=800&h=960&fit=crop" alt="Giuseppe Rambaldi footwear edit" loading="lazy">
                     </a>
                 </div>
-                @endforeach
+                <div class="gallery__item">
+                    <a href="#accessories-carousel-heading">
+                        <img src="https://plus.unsplash.com/premium_photo-1681498856888-2f3552c0b189?fm=jpg&q=80&w=800&h=960&fit=crop" alt="Giuseppe Rambaldi leather bag edit" loading="lazy">
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -193,8 +196,8 @@
 
     <div class="hero-image">
         <div class="hero-split">
-            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Men tailored dark suit look" loading="lazy">
-            <img src="https://images.unsplash.com/photo-1788800602386-c8b87d386c5d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Women evening runway look" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Men tailored dark suit look">
+            <img src="https://images.unsplash.com/photo-1788800602386-c8b87d386c5d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Women evening runway look">
         </div>
         <div class="hero-text">
             <h1>Giuseppe Rambaldi</h1>
@@ -220,7 +223,7 @@
     <!-- The hero image tag and the img search tag originally came from W3C. I asked Google Gemini to find the links to the images and apply them. -->
     <div class="hero-image">
         <img src="https://images.vs-static.com/4Dmypj-_hspjjK_71Iiocl4gaHg=/536x0:1578x1563/1900x0/R222_TBA_Shot_02_0274_FNL_150dpi_705c07af3e/R222_TBA_Shot_02_0274_FNL_150dpi_705c07af3e.webp"
-            alt="The charm of the festive season women's evening collection" loading="lazy">
+            alt="The charm of the festive season women's evening collection">
         <div class="hero-text">
             <h2>The charm of the festive season</h2>
             <a href="#accessories-carousel-heading" class="hero-cta">Discover the women's collection</a>
@@ -229,7 +232,7 @@
 
     <div class="hero-image">
         <img src="https://www.azafashions.com/blog/wp-content/uploads/2023/07/Horizontal-1.jpg"
-            alt="The dress code of the festive season men's evening suit" loading="lazy">
+            alt="The dress code of the festive season men's evening suit">
         <div class="hero-text">
             <h2>The dress code of the festive season</h2>
             <a href="#accessories-carousel-heading" class="hero-cta">Discover the men's collection</a>
@@ -238,7 +241,7 @@
 
     <div class="hero-image">
         <img src="https://ilziyokwyxmiwigugrcl.supabase.co/storage/v1/object/public/admin-uploads/stories/1791446282079-71pqx1s.png"
-            alt="Our table selection festive dining table setting" loading="lazy">
+            alt="Our table selection festive dining table setting">
         <div class="hero-text">
             <h2>Our table selection</h2>
             <a href="#recommended-heading" class="hero-cta">Discover the collection</a>
@@ -296,6 +299,25 @@
     </section>
     <!-- END: Recommended products section -->
 
+    <!-- proveniente dalla lezione 80 del repository di Ale66 but adapted by Gemini -->
+    <div id="salutation" class="salutation"></div>
+    <div class="salutation">
+        <label for="bgColorPicker">Background color:</label>
+        <input type="color" id="bgColorPicker" value="#ffffff">
+    </div>
+
+    <!-- Manual seasonal theme switcher adapted from the seasonal theme lesson (Ale66) and refined with Google Gemini -->
+    <div class="salutation" id="seasonControls" aria-label="Seasonal theme controls">
+        <span>Seasonal theme:</span>
+        <button type="button" data-season-btn="default">Default</button>
+        <button type="button" data-season-btn="blackfriday">Black Friday</button>
+        <button type="button" data-season-btn="christmas">Christmas</button>
+    </div>
+
+    <!-- START: A/B test status banner (Origin: Ale66's GitHub repository 84-ab-testing, modified by Google Gemini) -->
+    <div class="salutation" id="abTestStatus" aria-label="A/B test variant status"></div>
+    <!-- END: A/B test status banner -->
+
     <hr>
 
     <section class="footer-columns" aria-label="Site sections">
@@ -324,18 +346,18 @@
     <div class="top-bar">
         <div class="social-icons">
             <p>Follow us on:</p>
-            <i class="fa fa-facebook-f" aria-hidden="true"></i>
-            <i class="fa fa-instagram" aria-hidden="true"></i>
-            <i class="fa fa-youtube-play" aria-hidden="true"></i>
+            <i class="fa fa-facebook-f" aria-label="Facebook" role="img"></i>
+            <i class="fa fa-instagram" aria-label="Instagram" role="img"></i>
+            <i class="fa fa-youtube-play" aria-label="YouTube" role="img"></i>
         </div>
 
         <!-- The original social media and payment icons come from W3C. They don't work since there are no real social media accounts since the subject of the site (Giuseppe Rambaldi) is not real. At first the icons didn't appear and so I asked Google Gemini to give me the link to Fontawesome to put in the link section. -->
         <!-- The div element comes from W3C -->
 
         <div class="payment-icons">
-            <i class="fa fa-cc-paypal" aria-hidden="true"></i>
-            <i class="fa fa-cc-mastercard" aria-hidden="true"></i>
-            <i class="fa fa-cc-visa" aria-hidden="true"></i>
+            <i class="fa fa-cc-paypal" aria-label="PayPal" role="img"></i>
+            <i class="fa fa-cc-mastercard" aria-label="Mastercard" role="img"></i>
+            <i class="fa fa-cc-visa" aria-label="Visa" role="img"></i>
         </div>
     </div>
 
@@ -343,7 +365,7 @@
     <footer class="footer">
         Copyright &copy; 2026 Giuseppe Rambaldi - All rights reserved
     </footer>
-    <!-- I chose a color scheme with light grey, dark grey and ... because it fitted the elegant atmosphere of an elegant website -->
+    <!-- I chose a color scheme with light grey, dark grey and black because it fitted the elegant atmosphere of an elegant website -->
 
     <div class="return-banner">
         <a href="#top">Get back to the top</a>
@@ -353,4 +375,3 @@
 </body>
 
 </html>
-
