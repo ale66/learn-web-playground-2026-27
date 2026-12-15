@@ -87,11 +87,146 @@ nav a:hover {
     color: rgb(174, 126, 81);
 }
 
-aside {
-    display: inline-block;
-    position: right;
-    vertical-align: top;
-    width: 25%;
-    background-color: #b4a7d6;
+/* HAMBURGER MENU */
 
+/* Hidden on desktop */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: rgb(20, 20, 18);
+}
+
+/* resposniveness and visualisation for different devices!! */
+@media screen and (max-width: 768px) {
+
+    .header {
+        height: 80px;
+        padding: 0 15px;
+    }
+    .logo img {
+        width: 120px;
+    }
+    
+    .hamburger { /* Show hamburger */
+        display: block;
+    }
+
+    nav { /* Hide navigation links on phones */
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: white;
+        width: 200px;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Display links when menu is opened */
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    
+    .hero-image { /* Make hero image fit mobile screens */
+        width: 100%;
+        height: 70vh;
+        background-position: center;
+    }
+
+    
+    h1 { /* Adjust heading for mobile visual */
+        font-size: 32px;
+        float: none;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+}
+
+@media (min-width: 768px) {/*adjusting article on phones*/
+
+    .articles {
+        display: flex;
+        justify-content: center;
+    }
+
+    .unimi-article {
+        width: 45%;
+    }
+
+}
+/* video di youtube !!! */
+
+.video-section {
+    text-align: center;
+    padding: 30px;
+}
+
+.video-section h2 {
+    text-align: center;
+}
+
+.video-section iframe {
+    max-width: 100%;
+    border: none;
+}
+
+/*articlessss*/
+
+.articles {
+    padding: 20px;
+}
+
+.unimi-article {
+    background-color: #F3EAE0;
+    padding: 20px;
+    margin: 15px;
+}
+
+.unimi-article h2 {
+    text-align: left;
+}
+
+.unimi-article p {
+    font-size: 16px;
+}
+
+.unimi-article a {
+    color: rgb(174, 126, 81);
+    font-weight: bold;
+    text-decoration: none;
+}
+/*FOOTER with insta link*/
+
+.footer {
+    background-color: rgb(20, 20, 18);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer a:hover {
+    color: rgb(174, 126, 81);
 }
