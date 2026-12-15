@@ -17,7 +17,7 @@ body {
     width: 100%;
     min-height: 100vh;
     box-sizing: border-box;
-    padding: 20px 3%;
+    padding: 20px;
     padding-bottom: 1em;
     background-image: url("../imgs/torrevelascabw.jpg");
     background-position: center;
@@ -30,19 +30,26 @@ body {
     padding:0;
     float: left;
     width: 24%;
-    max-width: 350px;
+    max-width: 100%;
     height: auto;
-    margin: 60px 3% 0;
+    margin: 60px;
     }
 
 .minerva-logo { 
     display: block;
     padding: 0
     margin: 0 auto;
-    width: min(200px, 40%);
+    width: min(200px,40%);
     height: auto;
    }
 
+.logo-icons-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.2rem;
+    }
 a {color: rgba(228, 214, 159, 0.879)}
 a:link {color: rgba(228, 214, 159);
         text-decoration: none;}
@@ -161,7 +168,7 @@ footer {
     color:rgba(228, 214, 159);
 }
 
-@media screen and (max-width: 1439px) {
+@media screen and (max-width: 1200px) {
     .sedecentrale {
         display: none;
     }
@@ -190,7 +197,7 @@ footer {
         margin-top: 70px}   
 
 
-@media screen and (min-width: 1440px) {
+@media (min-width: 1201px) {
     .title {
         font-size: 115px;
     }
@@ -205,7 +212,7 @@ footer {
     margin-right: auto;
     height: 80px;
     width: 250px;
-    margin-top: 30px;
+    margin-top: 20px;
     font-size: 30px;
     border-radius: 60px;
     
@@ -216,7 +223,7 @@ footer {
     display: block;
     height: 80px;
     width: 250px;
-    margin-top: 70px;
+    margin-top: 30px;
     margin-left: auto;
     margin-right: auto;
     font-size: 30px;
@@ -226,7 +233,7 @@ footer {
 
 }
 
-@media screen and (max-width: 600px) {
+@media (max-width: 600px) {
 
     .video-maps-container {
         flex-direction: column;

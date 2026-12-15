@@ -23,10 +23,10 @@
 }
 
 .logo {
-    width: 160px;
+    width: 10rem;
     height: auto;
-    margin-top: 15px;
-    margin-left: 30px;
+    margin-top: 0.94rem;
+    margin-left: 1.9rem;
     float: left;
 }
 
@@ -52,7 +52,7 @@
 .hero-text h1 {
     font-size: 3.2rem;
     margin-bottom: 10px;
-     color: rgba(255, 255, 255, 0.85);
+     color: white;
 }
 
 .hero-text h2 {
@@ -64,7 +64,7 @@
 .header {
   position: relative;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 40px;
     width: 85%;
     max-width: 1200px;
@@ -94,7 +94,7 @@ width: 50%;
   justify-content: flex-start;
   align-items: flex-start;
     color: rgb(233, 190, 133);
-    margin-top: 30px;
+    margin-top: 0;
 }
 
 .header-info .surtitle {
@@ -157,19 +157,19 @@ nav a:hover {
     box-shadow: 0 6px 20px rgba(245, 222, 179, 0.4);
 }
 
-.location-container {
-    display: flex;
-    justify-content: center;
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
     width: 90%;
-    max-width: 600px;
-    margin: 50px auto;
+    max-width: 1050px;
+    margin: 40px auto;
 }
 
-.location-card {
+.info-card {
     background-color: rgba(245, 245, 245, 0.95);
     border-radius: 20px;
-    padding: 30px;
-    width: 100%;
+    padding: 20px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -177,8 +177,8 @@ nav a:hover {
     text-align: left;
 }
 
-.location-badge {
-    background-color: #8b1d24;
+.card-badge {
+    background-color: #bc8b21;
     color: white;
     font-size: 0.75rem;
     font-weight: 700;
@@ -188,27 +188,32 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-.location-card h3 {
-    color: #8b1d24;
+.info-card h3 {
+    color: #bc8b21;
     font-family: serif;
-    font-size: 1.6rem;
+    font-size: 1.4rem;
     margin: 0 0 10px 0;
 }
 
-.location-card p {
+.info-card p {
     color: #444444;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     line-height: 1.5;
     margin-bottom: 20px;
+    flex-grow: 1; 
 }
 
 .map-box {
     width: 100%;
-    height: 200px;
+    height: 160px;
     border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 20px;
+    margin-bottom: 20px; 
     border: 1px solid rgba(0, 0, 0, 0.1);
+    background-color: #fcfcfc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .map-box img {
@@ -218,8 +223,12 @@ nav a:hover {
 }
 
 
-.location-btn {
-    background-color: #8b1d24;
+.info-card:nth-child(3) .map-box img {
+    object-fit: contain;
+}
+
+.card-btn {
+    background-color: #bc8b21;
     color: white;
     text-decoration: none;
     font-size: 0.9rem;
@@ -227,8 +236,103 @@ nav a:hover {
     padding: 10px 22px;
     border-radius: 15px;
     transition: background-color 0.3s ease;
+    margin-top: auto;
 }
 
-.location-btn:hover {
-    background-color: #6a141a;
+.card-btn:hover {
+    background-color: #9e7319; 
+}
+
+@media (max-width: 768px) {
+    .info-card {
+        padding: 20px 15px;
+    }
+}
+
+.site-footer {
+  background-color: #f3e5c8; 
+    color: #3a2e25; 
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    margin-top: 5rem;
+    border-top: 3px solid #bc8b21;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+.site-footer p {
+    font-size: 1rem;
+    color: #9e7319; 
+    font-weight: 600;
+    text-shadow: none; 
+    opacity: 1;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    padding: 0;
+}
+
+.footer-links a {
+    color: #9e7319;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-shadow: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #3a2e25;
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; 
+    margin-top: 0.5rem;
+}
+
+.facebook {
+    width: 1.25rem;
+    height: auto;
+    display: inline-block;
+    margin: 0 0.75rem;
+    filter: invert(43%) sepia(74%) saturate(568%) hue-rotate(11deg) brightness(92%) contrast(91%);
+}
+
+.instagram {
+     width: 1.25rem;
+    height: auto;
+    display: inline-block;
+    margin: 0 0.75rem;
+    filter: invert(43%) sepia(74%) saturate(568%) hue-rotate(11deg) brightness(92%) contrast(91%);
+}
+
+.youtube {
+    width: 1.25rem;
+    height: auto;
+    display: inline-block;
+    margin: 0 0.75rem;
+    filter: invert(43%) sepia(74%) saturate(568%) hue-rotate(11deg) brightness(92%) contrast(91%);
+}
+
+.linkedin {
+   width: 1.25rem;
+    height: auto;
+    display: inline-block;
+    margin: 0 0.75rem;
+    filter: invert(43%) sepia(74%) saturate(568%) hue-rotate(11deg) brightness(92%) contrast(91%);
 }
