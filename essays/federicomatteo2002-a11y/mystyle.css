@@ -66,14 +66,32 @@ body {
 }
 
 .official-text {
-  width: 60%;
+  width: min(90%, 800px);
   background-color: darkgrey;
-  text-align: center;
   color: white;
   padding: 20px;
-  margin: 10px auto;
+  margin: 16px auto;
   border-radius: 5px;
   box-sizing: border-box;
+  text-align: center;
+}
+
+.official-text p {
+  background-color: transparent;
+  padding: 6px 0;
+  margin: 0 auto 12px;
+  border-radius: 0;
+}
+
+.official-text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .official-text {
+    width: min(60%, 800px);
+    padding: 24px 32px;
+  }
 }
 
 /* Style the navigation bar */
