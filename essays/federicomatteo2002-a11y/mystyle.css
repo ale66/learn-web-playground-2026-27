@@ -149,9 +149,19 @@ body {
 }
 
 .media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
   text-align: center;
   padding: 20px;
 }
+
+.media iframe {
+  display: block;
+  max-widht: 100%;
+  }
+
 
 #corso {
   scroll-margin-top: 60px;
