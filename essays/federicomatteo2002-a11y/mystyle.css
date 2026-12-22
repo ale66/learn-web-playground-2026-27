@@ -18,12 +18,24 @@ body {
   height: 100px;
   display: flex;
   align-items: center;
-  padding-left: 20px;
+  justify-content: space-between;
+  padding: 0 20px;
 }
 
 .site-header img {
   width: 80px;
   height: auto;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 20px;
+}
+
+.social-links a:hover {
+  opacity: 0.75;
 }
 
 .button {
@@ -66,6 +78,8 @@ body {
 
 /* Style the navigation bar */
 .navbar {
+  display: flex;
+  align-items: center;
   width: 100%;
   background-color: #555;
   overflow: auto;
@@ -76,12 +90,17 @@ body {
 
 /* Navbar links */
 .navbar a {
-  float: left;
   text-align: center;
   padding: 12px;
   color: white;
   text-decoration: none;
   font-size: 17px;
+  border-right: 1px solid #888;
+  white-space: nowrap;
+}
+
+.navbar a:last-child {
+  border-right: none;
 }
 
 /* Navbar links on mouse-over */
@@ -96,9 +115,19 @@ body {
 
 /* Add responsiveness - will automatically display the navbar vertically instead of horizontally on screens less than 500 pixels */
 @media screen and (max-width: 500px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
   .navbar a {
-    float: none;
     display: block;
+    border-right: none;
+    border-bottom: 1px solid #888;
+  }
+
+  .navbar a:last-child {
+    border-bottom: none;
   }
 }
 
@@ -125,101 +154,4 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   color: white;
-}
-
-/* Base styles for announcement bar, controls, and arrows created with Google Gemini */
-.announcement-bar {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #141414;
-  color: #ffffff;
-  min-height: 36px;
-  padding: 6px 24px;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 12px;
-  box-sizing: border-box;
-}
-
-.announcement-controls {
-  position: absolute;
-  left: 24px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #cccccc;
-}
-
-.announcement-counter {
-  font-size: 11px;
-  letter-spacing: 0.5px;
-}
-
-.announcement-arrow {
-  background: transparent;
-  border: none;
-  color: #ffffff;
-  font-size: 16px;
-  line-height: 1;
-  padding: 0 4px;
-  cursor: pointer;
-}
-
-.announcement-arrow:hover {
-  opacity: 0.7;
-}
-
-/* Moving announcement bar ticker (reverse direction) created with Google Gemini */
-.announcement-viewport {
-  flex: 1;
-  min-width: 0;
-  overflow: hidden;
-  padding: 0 110px;
-  box-sizing: border-box;
-}
-
-.announcement-marquee {
-  display: flex;
-  align-items: center;
-  width: max-content;
-  will-change: transform;
-  animation: announcement-scroll-reverse 18s linear infinite;
-}
-
-.announcement-bar:hover .announcement-marquee {
-  animation-play-state: paused;
-}
-
-.announcement-marquee .announcement-text {
-  flex: 0 0 auto;
-  padding: 0 48px 0 0;
-  margin: 0;
-  white-space: nowrap;
-}
-
-@keyframes announcement-scroll-reverse {
-  0% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0);
-  }
-}
-
-@media screen and (max-width: 650px) {
-  .announcement-bar {
-    flex-direction: column;
-    gap: 4px;
-    padding: 8px 14px;
-  }
-
-  .announcement-controls {
-    position: static;
-  }
-
-  .announcement-viewport {
-    width: 100%;
-    padding: 0;
-  }
 }
