@@ -66,12 +66,12 @@ body {
 }
 
 .official-text {
-  float: left;
   width: 60%;
   background-color: darkgrey;
+  text-align: center;
   color: white;
   padding: 20px;
-  margin: 10px;
+  margin: 10px auto;
   border-radius: 5px;
   box-sizing: border-box;
 }
