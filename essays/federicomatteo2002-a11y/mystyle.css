@@ -184,6 +184,8 @@ body {
   max-width: 600px;
   padding: 5px;
   box-sizing: border-box;
+  margin-bottom: 20px;
+  margin-top: 20px;
 }
 
 .advise-rectangle h1 {
