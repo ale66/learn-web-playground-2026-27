@@ -205,9 +205,21 @@ body {
 
 .footer {
   text-align: left;
-  padding: 10px;
+  padding: 16px 20px;
   color: white;
   background-color: #555;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-text {
+  line-height: 1.5;
 }
 
 .footer-logo {
