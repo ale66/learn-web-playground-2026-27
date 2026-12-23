@@ -1,131 +1,81 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Università degli Studi di Milano: Corso di comunicazione pubblica e d’impresa (COM)</title>
-  <meta name="description" content="">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corso COM — Università degli Studi di Milano</title>
   <link rel="stylesheet" href="mystyle.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="icon" type="image/x-icon" href="https://commons.wikimedia.org/wiki/Special:FilePath/Unimi-logo.png">
 </head>
-
-<body>
+<body id="top">
   <header class="site-header">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Unimi-logo.png" alt="Minerva, Università degli Studi di Milano">
-    <div class="social-links">
-      <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
-      <a href="#" class="fa fa-linkedin-square" aria-label="LinkedIn"></a>
-      <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
-      <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
-    </div>
+    <a href="#top" aria-label="Home">
+      <img src="imgs/LogoFooter_a9f0c3692bf29c71609e5f204522c5d4_0.png" alt="Logo Università degli Studi di Milano">
+    </a>
+    <nav class="social-links" aria-label="Social">
+      <a href="https://www.unimi.it/it" target="_blank" rel="noopener noreferrer">Unimi</a>
+    </nav>
   </header>
 
-  <nav class="navbar">
-    <a href="https://www.unimi.it/it">Home</a>
-    <a href="https://www.unimi.it/it/corsi">Corsi</a>
-    <a href="https://www.unimi.it/it/corsi/corsi-di-laurea-magistrale">Laurea Magistrale</a>
-    <a href="#corso">Comunicazione pubblica e d’impresa (COM)</a>
+  <nav class="navbar" aria-label="Navigazione principale">
+    <a href="#corso" class="active">Il corso</a>
+    <a href="#immatricolazione-title">Immatricolazione</a>
   </nav>
 
-  <div class="advise-rectangle">
-  <h1>Lesson suspension</h1>
-  <p>The lessons will be suspended from the 25th of December to January the 6th.</p>
-</div>
-
-  <div class="hero-image">
+  <section class="hero-image" aria-label="Immagine di copertina">
     <div class="hero-text">
-      <h1>Università degli studi di Milano</h1>
-      <p>Laurea Magistrale - A. A. 2026/27</p>
-      <a class="button" href="#corso">Scopri il corso</a>
+      <h1>Comunicazione pubblica e d'impresa</h1>
+      <a class="button" href="#immatricolazione-title">Scopri di più</a>
     </div>
-  </div>
+  </section>
 
-  <main class="main-text">
-    <h1>Laurea magistrale</h1>
-    <h2>LM-59 R - Scienze della comunicazione pubblica, d'impresa e pubblicità</h2>
+  <main>
+    <section id="corso" class="main-text">
+      <h1>Presentazione del corso</h1>
+      <p>Informazioni principali sul percorso di laurea magistrale.</p>
+    </section>
 
-    <div class="official-text">
-      <h2 id="corso">Il corso</h2>
-      <p>Il corso prepara gli studenti a lavorare nei settori comunicativi di aziende private o istituzioni pubbliche.</p>
-      <p>È erogato sia in lingua italiana che in inglese.</p>
-    </div>
-    <div style="clear: both;"></div>
+    <section class="accordion-section" aria-labelledby="immatricolazione-title">
+      <h2 id="immatricolazione-title">Immatricolazione</h2>
 
- 
-  
-<button onclick="myFunction('Demo1')" class="w3-button w3-block w3-black">
-  Requisiti
-</button>
-
-<div id="Demo1" class="accordion">
-  <p> Possono accedere gli studenti delle classi L-20 Scienze della comunicazione, L-18 Scienze dell'economia e della gestione aziendale, L-1 - Classe delle lauree in beni culturali, L-3 - Classe delle lauree in discipline delle arti figurative, della musica, dello spettacolo e della moda, L-5 - Classe delle lauree in filosofia, L-6 - Classe delle lauree in geografia, L-10 - Classe delle lauree in lettere, L-11 - Classe delle lauree in lingue e culture moderne, L-12 - Classe delle lauree in mediazione linguistica, L-14 - Classe delle lauree in scienze dei servizi giuridici, L-15 - Classe delle lauree in scienze del turismo, L-16 - Classe delle lauree in scienze dell'amministrazione e dell'organizzazione, L-19 - Classe delle lauree in scienze dell'educazione e della formazione, L-42 - Classe delle lauree in storia, L-31 Scienze e tecnologie informatiche, L-24 - Classe delle lauree in scienze e tecniche psicologiche, L-33 - Classe delle lauree in scienze economiche, L-36 - Classe delle lauree in scienze politiche e delle relazioni internazionali, L-37 - Classe delle lauree in scienze sociali per la cooperazione, lo sviluppo e la pace, L-39 - Classe delle lauree in servizio sociale, L-40 - Classe delle lauree in sociologia; </p>
-</div>
-
-    <div class="media">
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/ZP-8QcPAa58"
-        title="University of Milan Presentation"
-        allowfullscreen></iframe>
-
+      <details class="accordion-item">
+        <summary class="accordion-summary">
+          <span>Requisiti, modalità di verifica e obblighi formativi</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-panel">
+          <p>
+            Possono accedere al corso di laurea magistrale in Comunicazione pubblica e d'impresa
+            i laureati e le laureate nelle classi indicate...
+          </p>
         </div>
+      </details>
 
-<div>
-      <iframe
-        width="450"
-        height="250"
-        style="border:0;"
-        referrerpolicy="strict-origin-when-cross-origin"
-        loading="lazy"
-        src="https://maps.google.com/maps?q=Universit%C3%A0%20degli%20Studi%20di%20Milano&t=&z=15&ie=UTF8&iwloc=&output=embed"
-        allowfullscreen></iframe>
-
+      <details class="accordion-item">
+        <summary class="accordion-summary">
+          <span>Ammissione e immatricolazione</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-panel">
+          <p>Dettagli su scadenze e procedura di immatricolazione.</p>
         </div>
-    
-
-    <article>
-      <h2>Google Chrome</h2>
-      <p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
-    </article>
-
-    <article>
-      <h2>Mozilla Firefox</h2>
-      <p>Mozilla Firefox is an open-source web browser developed by Mozilla. Firefox has been the second most popular web browser since January, 2018.</p>
-    </article>
-
-    <article>
-      <h2>Microsoft Edge</h2>
-      <p>Microsoft Edge is a web browser developed by Microsoft, released in 2015. Microsoft Edge replaced Internet Explorer.</p>
-    </article>
+      </details>
+    </section>
   </main>
 
   <footer class="footer">
-  <div class="footer-content">
-    <div class="footer-text">
-      Università degli studi di Milano <br>
-      Tel: +39 02 5032 5032 <br>
-      InformaStudenti <br>
-      <b> Posta Elettronica Certificata </b> <br>
-      <b> C.F. 80012650158 - P.I. 03064870151 </b> <br>
-      <b> Codice LEI </b> <br>
-      ©Copyright 2025
+    <div class="footer-content">
+      <div class="footer-text">
+        Università degli studi di Milano <br>
+        Tel: +39 02 5032 5032 <br>
+        InformaStudenti <br>
+        Posta Elettronica Certificata <br>
+        C.F. 80012650158 - P.I. 03064870151 <br>
+        Codice LEI <br>
+        ©Copyright 2025
+      </div>
+
+      <img class="footer-logo" src="imgs/LogoFooter_a9f0c3692bf29c71609e5f204522c5d4_0.png" alt="Logo Università degli Studi di Milano">
     </div>
-
-    <img class="footer-logo" src="imgs/LogoFooter_a9f0c3692bf29c71609e5f204522c5d4_0.png" alt="Logo Università degli Studi di Milano">
-  </div>
-</footer>
-
-  <script>
-    document.title = "Università degli Studi di Milano: Corso di comunicazione pubblica e d’impresa (COM)";
-  </script>
-
-  <script>
-function myFunction(id) {
-  document.getElementById(id).classList.toggle("w3-show");
-}
-</script>
+  </footer>
 </body>
 </html>
