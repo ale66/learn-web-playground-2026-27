@@ -209,3 +209,10 @@ body {
   color: white;
   background-color: #555;
 }
+
+.footer-logo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
