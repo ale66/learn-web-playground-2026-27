@@ -222,6 +222,300 @@ body {
   line-height: 1.5;
 }
 
+body {
+  color: white;
+  background-color: darkgrey;
+  margin: 0;
+}
+
+.hero-image {
+  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Torre_Velasca,_Milan.jpg");
+  height: 400px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.site-header {
+  background-color: darkgrey;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.site-header img {
+  width: 80px;
+  height: auto;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 20px;
+}
+
+.social-links a:hover {
+  opacity: 0.75;
+}
+
+.button {
+  display: inline-block;
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #000;
+}
+
+.main-text {
+  color: white;
+  background-color: darkgrey;
+  padding: 30px;
+  text-align: center;
+}
+
+.main-text h1 {
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.main-text p {
+  background-color: darkgrey;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.official-text {
+  width: min(90%, 800px);
+  background-color: darkgrey;
+  color: white;
+  padding: 20px;
+  margin: 16px auto;
+  border-radius: 5px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.official-text p {
+  background-color: transparent;
+  padding: 6px 0;
+  margin: 0 auto 12px;
+  border-radius: 0;
+}
+
+.official-text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .official-text {
+    width: min(60%, 800px);
+    padding: 24px 32px;
+  }
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  background-color: #555;
+  overflow-x: auto;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  text-align: center;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  border-right: 1px solid #888;
+  white-space: nowrap;
+}
+
+.navbar a:last-child {
+  border-right: none;
+}
+
+.navbar a:hover {
+  background-color: #000;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+
+@media screen and (max-width: 500px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navbar a {
+    display: block;
+    border-right: none;
+    border-bottom: 1px solid #888;
+  }
+
+  .navbar a:last-child {
+    border-bottom: none;
+  }
+}
+
+.media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  padding: 20px;
+}
+
+.media iframe {
+  display: block;
+  max-width: 100%;
+}
+
+#corso {
+  scroll-margin-top: 60px;
+}
+
+.advise-rectangle {
+  background-color: #1d4ed8;
+  color: #f8fafc;
+  min-height: 30px;
+  max-width: 600px;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  margin: 20px auto;
+  border-left: 8px solid #7ec4dc;
+}
+
+.advise-rectangle h1 {
+  font-size: 1.5rem;
+  color: #fff;
+  padding: 0 0 6px;
+  margin: 0;
+}
+
+.advise-rectangle p {
+  font-size: 1rem;
+  max-width: 100%;
+  color: #f8fafc;
+  padding: 0;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.footer {
+  text-align: left;
+  padding: 16px 20px;
+  color: white;
+  background-color: #555;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-text {
+  line-height: 1.5;
+}
+
+.footer-logo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.accordion-section {
+  width: min(90%, 900px);
+  margin: 24px auto;
+}
+
+.accordion-section h2 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.accordion-item {
+  border-top: 1px solid #888;
+}
+
+.accordion-item:last-child {
+  border-bottom: 1px solid #888;
+}
+
+.accordion-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 12px;
+  cursor: pointer;
+  font-size: 1.15rem;
+  color: #fff;
+  background-color: #555;
+}
+
+.accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-summary:hover,
+.accordion-summary:focus-visible {
+  background-color: #3f3f3f;
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.accordion-icon::before {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.accordion-item[open] .accordion-icon::before {
+  content: "×";
+}
+
+.accordion-panel {
+  padding: 14px 16px 18px;
+  background-color: #484848;
+  color: #f8fafc;
+  line-height: 1.5;
+}
+
+.accordion-panel p {
+  margin: 0;
+}
+
 .footer-logo {
   width: 220px;
   max-width: 100%;
