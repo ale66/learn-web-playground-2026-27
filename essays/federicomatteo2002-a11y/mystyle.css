@@ -186,6 +186,7 @@ body {
   box-sizing: border-box;
   margin-bottom: 20px;
   margin-top: 20px;
+  border-left: 8px solid #7ec4dc;
 }
 
 .advise-rectangle h1 {
@@ -203,3 +204,5 @@ body {
   margin: 0;
   line-height: 1.4;
 }
+
+
